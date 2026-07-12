@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./sass/index.sass" />
+    <script type="module" src="./src/controller.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>AI path finding</h1>
+      </header>
+      <section class="visualizer-container">
+        <div class="maze"></div>
+        <div class="side">
+          <select class="algorithm" name="algorithm" id="alg">
+            <option value="BFS">Breadth Fisrt Search</option>
+            <option value="A" disabled>A*</option>
+          </select>
+          <button class="generate-btn" id="generate-btn">
+            generate a random maze
+          </button>
+          <button class="find-btn" style="display: none" id="find-btn">
+            find
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
